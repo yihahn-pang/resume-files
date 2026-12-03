@@ -11,6 +11,7 @@
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
+\usepackage{array}
 \input{glyphtounicode}
 
 \pagestyle{fancy}
@@ -26,6 +27,7 @@
 \addtolength{\topmargin}{-0.5in}
 \addtolength{\textheight}{1.1in}
 
+\hypersetup{pdftitle={Yi Hahn Pang - Resume}, pdfauthor={Yi Hahn Pang}}
 \urlstyle{same}
 
 \raggedbottom
@@ -60,10 +62,10 @@
 }
 
 \newcommand{\resumeProjectHeading}[2]{
-    \item
+    \vspace{-2pt}\item
     \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & #2 \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-5pt}
 }
 
 \newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
@@ -85,7 +87,7 @@
     \href{mailto:yihahn.pang@gmail.com}{\underline{yihahn.pang@gmail.com\vphantom{gpy/|}}} $|$ 
     \href{https://linkedin.com/in/yihahn-pang}{\underline{linkedin.com/in/yihahn-pang\vphantom{gpy/|}}} $|$
     \href{https://github.com/yihahn-pang}{\underline{github.com/yihahn-pang\vphantom{gpy/|}}} $|$
-    \href{https://yihahn-pang.github.io}{\underline{yihahnpang.com\vphantom{gpy/|}}}
+    \href{https://yihahn-pang.github.io}{\underline{yihahn-pang.github.io\vphantom{gpy/|}}}
 \end{center}
 
 
@@ -134,15 +136,17 @@
 
 %-----------SKILLS-----------
 \section{Skills}
- \begin{itemize}[leftmargin=0in, label={}]
-    \small{\item{
-     \textbf{Languages \& Libraries}{: Python (Pandas, NumPy, FastAPI, PyTorch, Scikit-learn), SQL, Java, R} \\
-     \textbf{Data Processing \& Orchestration}{: Spark (PySpark), Airflow, Kafka, dbt} \\
-     \textbf{Data Platforms \& Databases}{: Snowflake, BigQuery, Fabric, PostgreSQL, MongoDB, DuckDB} \\
-     \textbf{Cloud, DevOps \& Analytics}{: GCP, Azure, Docker, Git, CI/CD, Tableau, Power BI} \\
-     \textbf{Certifications}{: \href{https://www.credly.com/badges/bba4abd9-81f5-4ed4-a6aa-f4015365b16c/linked_in_profile}{\underline{AWS Certified Cloud Practitioner\vphantom{qy}}}, \href{https://credentials.databricks.com/a02dda1d-38d4-4603-8807-9d2133eec2f2\#acc.Hrl34Xas}{\underline{Databricks Certified Data Engineer Associate\vphantom{qy}}}}
-    }}
- \end{itemize}
+  {\small
+  \begin{tabularx}{\textwidth}{@{}>{\bfseries}l@{\hspace{10pt}}X@{}}
+    Languages              & Python, SQL, Java, R \\
+    Frameworks \& Libraries & Pandas, NumPy, Scikit-learn, PyTorch, FastAPI \\
+    Data Engineering       & Spark (PySpark), Airflow, Kafka, dbt \\
+    Databases \& Platforms  & Snowflake, BigQuery, Fabric, PostgreSQL, MongoDB, DuckDB \\
+    Cloud \& Tools          & GCP, Azure, Docker, Git, CI/CD, Tableau, Power BI \\
+    Certifications         & \href{https://www.credly.com/badges/bba4abd9-81f5-4ed4-a6aa-f4015365b16c/linked_in_profile}{\underline{AWS Certified Cloud Practitioner\vphantom{qy}}}, \href{https://credentials.databricks.com/a02dda1d-38d4-4603-8807-9d2133eec2f2\#acc.Hrl34Xas}{\underline{Databricks Certified Data Engineer Associate\vphantom{qy}}} \\
+  \end{tabularx}
+  }
+  \vspace{-8pt}
 
 
 %-----------PROJECTS-----------
